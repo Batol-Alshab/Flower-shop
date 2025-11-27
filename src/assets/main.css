@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "./base.css";
+
+@layer base {
+  @font-face {
+    font-family: 'headline';
+    src: url('@/assets/fonts/headline.ttf') format('truetype');
+
+  }
+}
